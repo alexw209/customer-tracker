@@ -16,7 +16,7 @@ let customers = [
     {
         name:"SpongeBob",
         email:"sbob@usf.edu",
-        purchases:["spatula", "Pineapple", "Drivers License"]
+        purchases:["Spatula", "Pineapple", "Drivers License"]
     }
 ]
 
@@ -44,4 +44,4 @@ customers[1].purchases.push("Boat");
 
 // Display Customer Information
 
-customers.forEach(customer => console.log(`Name: ${customer.name} | Email: ${customer.email} | Number of Purchases: ${customer.purchases.length}`));
+customers.forEach(customer => console.log(`Name: ${customer.name} \nEmail: ${customer.email} \nNumber of Purchases: ${customer.purchases.length}`));
