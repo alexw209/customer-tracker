@@ -5,7 +5,7 @@
 let customers = [
     {
         name:"Bob Swag",
-        email:"bobswag@usf.edu",
+        email:"bswag@usf.edu",
         purchases: ["White Monster", "Dirt Bike", "Red Bull"]
     },
     {
